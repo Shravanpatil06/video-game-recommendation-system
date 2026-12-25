@@ -14,9 +14,10 @@ A Python project that generates Top-5 video game recommendations using Singular 
 - SVD
 - Network Science
 - Google Colab
+- 
+## 📁 Dataset
+Amazon Reviews 2023 (Video Games category) from McAuley Lab, UC San Diego. The project uses a limited sample.
 
 ## 🚀 How to Run
-1. Open the `.ipynb` file from this repository in Google Colab.
-2. Upload the dataset if the notebook asks for it.
-3. Click **Runtime → Run all**.
-4. 
+1. Open the `.ipynb` file in Google Colab.
+2. Click **Runtime → Run all**. The notebook downloads the data itself.
